@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Personal Portfolio Website</title>
+    <!----CSS link----->
+    <link rel="stylesheet" href="style.css" />
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+  </head>
+  <body>
+    <div class="hero" id="home">
+      <nav>
+        <h1>Pallavi</h1>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+         
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+       
+      </nav>
+
+      <div class="content">
+        <span class="title">Fresher</span>
+        <h1>Hello, I’m <span>Pallavi</span></h1>
+        <p>
+          Passionate Full Stack Developer | Web Developer
+
+        </p>
+        <div class="links">
+       <a href="https://www.linkedin.com/in/pallavi-patil-bb5078226/"
+     target="_blank" class="icon linkedin">
+    <i class="fa-brands fa-linkedin"></i>
+  </a>
+  <a href="https://github.com/Pspatilgithub"
+     target="_blank" class="icon linkedin">
+     <i class="fa-brands fa-github"></i>
+  </a>
+ </div>
+        <a href="https://drive.google.com/file/d/1r-uKena3axkeD3AipeKTzc5ARmcKCsSX/view" class="btn" target="_blank">Download CV</a>
+
+      </div>
+
+      <div class="hero-image">
+    <img src="Pallavi_Patil.JPG" alt="Pallavi Profile Image">
+  </div>
+    </div>
+  
+  <div class="about" id="about">
+  <div class="about-right">
+    <div class="cont">
+      <h1>About Me</h1>
+      <p>
+        I am a motivated and detail-oriented software developer with a strong foundation in Java and full-stack development. 
+        I have hands-on experience building web applications using Java, HTML, CSS, JavaScript, and databases like MySQL and MongoDB. 
+        I enjoy learning new technologies, solving real-world problems, and continuously improving my technical and problem-solving skills. 
+        I am eager to contribute to a dynamic team and grow as a professional developer.
+      </p>
+    </div>
+
+    <div class="me">
+      <button onclick="showTab('education', this)">Education</button>
+      <button onclick="showTab('skills', this)">Skills</button>
+      <button onclick="showTab('experience', this)">Experience</button>
+    </div>
+
+    <div class="tab-content">
+      <div class="tab" id="education">
+        <h2>Education</h2>
+        <p><b>B.E -- Computer Science Engineering</b></p>
+        <p>BLDEA's Dr P G Halakatti College of Engineering & Technology Vijayapura</p>
+        <p>CGPA: 7.5</p>
+        <p><b>PUC -- PCMB</b></p>
+        <p>S B Arts & K C P Science College Vijayapura</p>
+        <p>Percentage:</p>
+      </div>
+
+      <div class="tab" id="skills">
+        <h2>Skills</h2>
+        <p><b>Frontend:</b> HTML5, CSS3, JavaScript (DOM Manipulation, Event Handling), React.js (basic)</p>
+        <p><b>Programming:</b> Java (OOP, Collections Framework, Multithreading, JDBC, Servlets)</p>
+        <p><b>Database:</b> MySQL</p>
+        <p><b>Other Tools and Technologies:</b> Git, GitHub, Eclipse IDE, VS Code, MySQL Workbench</p>
+      </div>
+
+      <div class="tab" id="experience">
+        <h2>Experience</h2>
+        <p><b>Advanced Certification Course – HPC -- CDAC</b></p>
+        <p>Aug-2024 to Jan-2025</p>
+        <p>ompleted an industry-oriented program covering Advanced Programming, Data Structures & Algorithms, 
+          Cloud Computing, Parallel & Accelerator Programming (CUDA, OpenCL),
+           and Machine Learning fundamentals with hands-on exposure to cloud technologies.</p>
+          <p><b>Full Stack Developer Inten -- KodNest</b></p>
+        <p>Sep-2024 to Apr-2025</p>
+        <p>Worked on developing full-stack web applications using Java, HTML, CSS, JavaScript, and MySQL,
+           gaining hands-on experience in real-world project development.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="projects" id="projects">
+  <div class="projects-container">
+    <h1>My Projects</h1>
+    <p>Here are some of the projects I have worked on recently.</p>
+
+    <div class="project-cards">
+      <div class="project-card">
+  <h3>SalesSavvy E-Commerce Web Application</h3>
+
+  <ul class="project-points">
+    <li>
+      Developed a full-stack e-commerce application using Java, JavaScript, and MongoDB,
+      implementing product management, user authentication, shopping cart, and order processing.
+    </li>
+    <li>
+      Built a responsive and secure user interface with HTML, CSS, and JavaScript,
+      ensuring data validation, optimized database interactions, and scalable performance.
+    </li>
+  </ul>
+</div>
+
+      <div class="project-card">
+        <h3>Employee Management System</h3>
+        <p>Developed a CRUD application for managing employee records, including add, update, delete, and view
+operations, using Java and JDBC with MySQL, and designed optimized database queries and connections to
+ensure reliable data persistence, performance, and error handling.
+</p>
+        <!-- <a href="https://github.com/Pspatilgithub/TaskScheduler" target="_blank" class="btn">View Project</a> -->
+      </div>
+
+      <div class="project-card">
+        <h3>Sarcasm Detection on News Headlines Using Machine Learning</h3>
+        <p>Designed and implemented a sarcasm classification model using NLP and machine learning to detect subtle
+contextual and linguistic cues in news headlines. Applied preprocessing techniques such as stopword removal,
+stemming, and vectorization, and evaluated performance using precision, recall, and F1-score.</p>
+        <!-- <a href="https://github.com/Pspatilgithub/TaskScheduler" target="_blank" class="btn">View Project</a> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section class="contact" id="contact">
+  <div class="contact-container">
+    <h1>Contact Me</h1>
+    <p>If you’d like to work together or have any questions, feel free to reach out.</p>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> pallavi.s.patil200@gmail.com</p>
+      <p><strong>Location:</strong> Vijayapura, Karnataka</p>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
